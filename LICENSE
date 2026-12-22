@@ -1,0 +1,31 @@
+Pure Multicharacter - License
+Copyright (c) 2026 ma3iich. All rights reserved.
+
+Pure Multicharacter is sold on Tebex and delivered by the Cfx.re Asset Escrow system (Keymaster).
+Buying it gives you a personal, non-exclusive and non-transferable license to run it on the FiveM servers
+whose license key belongs to the Cfx.re account that bought it.
+
+YOU MAY
+- run it on your own FiveM servers (main and test servers of the same Cfx.re account);
+- change config.lua, the files of locales/, the pictures and music you put in web/loading/custom/ and every
+  file left open by the escrow, for your own servers.
+
+YOU MAY NOT
+- share, give away, resell, rent, re-upload or publish Pure Multicharacter or any part of it, free or paid,
+  modified or not (leaks included);
+- remove, bypass or try to break the escrow protection;
+- present it, or a modified copy, as your own work.
+
+A purchase is final once the resource is delivered to your Keymaster, except where the law of your country or the
+rules of Tebex say otherwise. Updates are given in the same Keymaster while the resource is maintained.
+
+THIRD-PARTY CONTENT
+- Grand Theft Auto V, its names, pictures, models and cutscenes belong to Rockstar Games and Take-Two Interactive.
+  FiveM belongs to Cfx.re. Pure Multicharacter is not made, endorsed or supported by them.
+- The Poppins font (web/fonts) is licensed under the SIL Open Font License 1.1: see web/fonts/OFL.txt.
+
+NO WARRANTY
+Pure Multicharacter is provided "as is", without warranty of any kind. The author is not liable for any damage,
+data loss or ban coming from its use.
+
+If any part of this license is not allowed by the law of your country, the rest still applies.
